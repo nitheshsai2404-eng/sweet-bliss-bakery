@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Bliss Bakery</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff0f5; color: #333; }
+    header { text-align: center; padding: 50px; background: linear-gradient(to right, #fbcfe8, #fce7f3); }
+    header h1 { font-size: 3em; margin: 0; }
+    header p { max-width: 600px; margin: 10px auto; font-size: 1.2em; }
+    .btn { background: #ec4899; color: white; padding: 12px 24px; border-radius: 12px; text-decoration: none; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 20px; }
+    .menu { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .card { background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 280px; }
+    .card img { width: 100%; border-radius: 12px 12px 0 0; height: 180px; object-fit: cover; }
+    .card-content { padding: 15px; }
+    .card h3 { margin: 0; font-size: 1.2em; }
+    .price { color: #db2777; font-weight: bold; margin-top: 5px; }
+    form { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 500px; margin: auto; }
+    input, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; }
+    button { background: #ec4899; color: white; padding: 12px; border: none; border-radius: 8px; width: 100%; font-size: 1em; }
+    footer { text-align: center; padding: 20px; background: #fbcfe8; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sweet Bliss Bakery</h1>
+    <p>Homemade cakes, cupcakes & cookies baked with love ❤️. Perfect for birthdays, parties, or just a sweet treat!</p>
+    <a href="#order" class="btn">Order Now</a>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      Hi! I’m a passionate home baker who loves creating sweet memories through cakes and bakes. Every treat is freshly prepared with premium ingredients — no shortcuts, just pure goodness!
+    </p>
+  </section>
+
+  <section>
+    <h2>Our Menu</h2>
+    <div class="menu">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?chocolate-cake" alt="Chocolate Truffle Cake">
+        <div class="card-content">
+          <h3>Chocolate Truffle Cake</h3>
+          <p class="price">₹750</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?red-velvet-cupcake" alt="Red Velvet Cupcakes">
+        <div class="card-content">
+          <h3>Red Velvet Cupcakes (6 pcs)</h3>
+          <p class="price">₹500</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?birthday-cake" alt="Custom Birthday Cake">
+        <div class="card-content">
+          <h3>Custom Birthday Cake</h3>
+          <p class="price">From ₹1200</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Place Your Order</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="text" placeholder="Phone Number" required>
+      <textarea placeholder="Your Order Details" rows="4" required></textarea>
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <footer>
+    <h3>Get in Touch</h3>
+    <p>📞 +91 98765 43210</p>
+    <p>📸 Instagram: @sweetbliss_bakery</p>
+  </footer>
+
+</body>
+</html>
